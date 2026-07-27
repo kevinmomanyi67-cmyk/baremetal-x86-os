@@ -1,7 +1,7 @@
 Bare-Metal x86 Operating System (my_os)
 A minimal, bare-metal 32-bit Operating System written from scratch in x86 Assembly (NASM) and freestanding C, built to run directly on x86 hardware or via virtualized emulators like QEMU.
 
-🛠 Project Architecture & Components
+Project Architecture & Components
 Plaintext
 my_os/
 ├── boot.asm          # Multiboot header & 32-bit Protected Mode entry point
