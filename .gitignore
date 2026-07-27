@@ -1,0 +1,6 @@
+# Build outputs and temporary folders
+*.o
+*.bin
+*.iso
+iso/
+.vscode/
